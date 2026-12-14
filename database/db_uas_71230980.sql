@@ -113,9 +113,9 @@ SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `users` WRITE;
 ALTER TABLE `users` DISABLE KEYS;
 INSERT INTO `users` VALUES
-(1,'Admin Laboratorium','admin@lab.test','$2y$12$4NJtDR/PLoS8R1DQR2.U8.g0dEKGUgdJzv.qMr1p0TyOAnpIrYp4m','admin'),
-(2,'Aurelio Theodhore Riyanto','theo@lab.test','$2y$12$m7F3eGtHWIGXFmKsOV/8/ep.HrsIFHc6KJYzCgHVZlLV2hnBD7Yi.','anggota'),
-(3,'Budi Santoso','budi@lab.test','$2y$12$rOAhvmLj2/EbBXDyDhVJl.OImIFlVIHd/GxkVTCRrpFVymOoRh52.','anggota');
+(1,'Admin Laboratorium','admin@lab.test','$2y$12$iWNAwJ7wO3BQ7qryPz16H.mApLFj91OHWv.qpuEYZQGl/Lz7pNVJ.','admin'),
+(2,'Aurelio Theodhore Riyanto','theo@lab.test','$2y$12$c1s4dQJWyxiXuPd5crULh.pRxYq8UtXvW1fOGcQuUF06FhT.ZQd1i','anggota'),
+(3,'Budi Santoso','budi@lab.test','$2y$12$eAD9zcToIE1eKjgj0k.FfOfJP05PLwoe5JwA2l0hxIUYUizteU21y','anggota');
 ALTER TABLE `users` ENABLE KEYS;
 UNLOCK TABLES;
 COMMIT;
